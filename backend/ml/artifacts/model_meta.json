@@ -1,0 +1,41 @@
+{
+  "version": "v20261206163436",
+  "algorithm": "tfidf_logreg",
+  "dataset": "Synthetic demo dataset",
+  "is_demo_dataset": true,
+  "n_train": 3200,
+  "n_test": 800,
+  "fraud_rate": 0.3832,
+  "metrics": {
+    "accuracy": 0.9613,
+    "precision": 0.9694,
+    "recall": 0.9283,
+    "f1": 0.9484,
+    "roc_auc": 0.9563
+  },
+  "all_candidates": {
+    "tfidf_logreg": {
+      "accuracy": 0.9613,
+      "precision": 0.9694,
+      "recall": 0.9283,
+      "f1": 0.9484,
+      "roc_auc": 0.9563
+    },
+    "tfidf_random_forest": {
+      "accuracy": 0.9625,
+      "precision": 0.9727,
+      "recall": 0.9283,
+      "f1": 0.95,
+      "roc_auc": 0.9588
+    },
+    "tfidf_xgboost": {
+      "accuracy": 0.9613,
+      "precision": 0.9694,
+      "recall": 0.9283,
+      "f1": 0.9484,
+      "roc_auc": 0.9588
+    }
+  },
+  "trained_at": "2026-12-06T16:34:36.951903+00:00",
+  "note": "Trained on template-generated synthetic data. Metrics are NOT representative of real-world performance. Retrain on EMSCAD or another labelled dataset."
+}
